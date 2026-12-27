@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Project Lifeline | Marc Sherwood" description="An independent Canadian project asking what could prevent life-changing injuries from FPV drones in Ukraine. Share a public study or a question worth asking." mainClass="flex-grow w-full">
+  <header class="intro">
+    <div class="wrap">
+      <p class="label">Independent research · Ukraine</p>
+      <h1>Project Lifeline</h1>
+      <p class="lead">What would give someone a better chance of coming home from a drone attack and walking through their own front door?</p>
+      <a class="button" href="#contribute">Share a question or source ↓</a>
+    </div>
+  </header>
+  <div class="wrap">
+    <section>
+      <h2>Why I’m asking</h2>
+      <p>I’m Marc Sherwood, a dad and lifelong tinkerer in British Columbia. I have a workshop, a 3D printer and a habit of building things to see if an idea holds up.</p>
+      <p>I started sketching something you could wear on a backpack. Then I realized I’d spent more time thinking about how it might work than asking what it would be like to carry it all day.</p>
+      <p>So I’m starting with the people who wear protective gear, help others evacuate or care for survivors of first-person view (FPV) drone attacks in Ukraine. I want to understand where a small change might prevent a life-changing injury.</p>
+      <p>This is a personal project. I’m not selling anything or raising money. I have no tested protective device to offer.</p>
+    </section>
+    <section>
+      <p class="label">Research notebook · 26 Dec 2026</p>
+      <h2>What happened to the person?</h2>
+      <p>In a simulated attack, <a href="https://frontliner.ua/en/a-last-resort-shot-how-ukrainian-innovation-takes-down-enemy-drones/">Frontliner reporters</a> saw a drone intercepted on every attempt. Sometimes it still landed close to them. The demonstration couldn’t tell us whether someone would have escaped injury in a real attack.</p>
+      <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/42283119/">study in Military Medicine</a> compared two groups of injured people treated with tourniquets in Ukraine. More than 60% in the 2025 group reached surgical teams after three hours, compared with 15% in 2016. The groups came from different operations, so the comparison can’t isolate the effect of drones alone.</p>
+      <p>One question I’m taking forward is how often studies follow a survivor long enough to find out whether they regained independent mobility.</p>
+    </section>
+    <section id="contribute">
+      <p class="label">Open invitation</p>
+      <h2>What am I missing?</h2>
+      <p>If you’re a medic, veteran, volunteer, survivor or rehabilitation specialist, I’d welcome a few lines on any one of these questions.</p>
+      <ul>
+        <li>What makes protective gear hard to wear for a full day?</li>
+        <li>What do outsiders overlook about recovery after an injury?</li>
+        <li>Which published study, interview or organization should I look at next?</li>
+      </ul>
+      <aside><strong>Please keep it general.</strong> Leave out names, locations, units, routes, tactics, medical records and unpublished footage. A public link is enough. There’s no need to recount a traumatic experience.</aside>
+      <p>Email shows me your sender address. I’ll ask before quoting you, naming you or publishing anything from your message. I’ll share research notes here, including corrections and ideas that didn’t hold up.</p>
+      <a class="button" href="mailto:marc@honeos.ai?subject=Project%20Lifeline%20%E2%80%94%20research">Email Marc about Lifeline ↗</a>
+      <p class="address">marc@honeos.ai · Opens your email app</p>
+    </section>
+  </div>
+</BaseLayout>
+<style>
+  .wrap{width:min(44rem,89%);margin:auto}
+  .intro{background:#102344;color:white;padding:clamp(3rem,8vw,6rem) 0;border-bottom:5px solid #ffcf55}
+  .label{font:500 .8rem/1.6 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:#2257ac}
+  .intro .label{color:#ffda78}
+  h1,h2{font-weight:650;letter-spacing:-.04em;line-height:1.08;margin:.75rem 0 1.25rem}
+  h1{font-size:clamp(2.6rem,8vw,5.8rem)}
+  h2{font-size:clamp(2rem,5vw,2.7rem)}
+  .lead{font-size:clamp(1.35rem,3vw,1.85rem);line-height:1.4;color:#e2edff}
+  section{padding:3rem 0;border-bottom:1px solid #cbd5e1;font-size:1.18rem;line-height:1.65;scroll-margin-top:5rem}
+  p+p,ul,aside{margin-top:1rem}
+  ul{list-style:disc;padding-left:1.25rem}
+  li{margin-bottom:.55rem}
+  aside{border-left:4px solid #eeb632;background:#fff7dc;padding:1.1rem;margin-bottom:1rem}
+  a{color:#184fa6;text-decoration:underline;text-underline-offset:.17em}
+  .button{display:inline-block;background:#164da4;color:white;padding:.85rem 1.25rem;border-radius:.5rem;font-size:1.05rem;font-weight:600;text-decoration:none;margin-top:1.6rem}
+  .intro .button{background:#ffda78;color:#102344}
+  .button:hover{text-decoration:underline}
+  .address{margin-top:.6rem;font-size:.94rem;color:#475569}
+</style>
