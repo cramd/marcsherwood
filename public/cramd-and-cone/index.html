@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CRAMD &amp; CONE // Special Issue No. 042 — The Sean Martens Issue</title>
+  <meta name="description" content="Cramd &amp; Cone Special Issue No. 042: The Sean Martens Issue, by Marc Sherwood." />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta property="og:title" content="CRAMD &amp; CONE // Special Issue No. 042" />
+  <meta property="og:description" content="The Sean Martens Issue — He Always Shows Up." />
+  <meta property="og:image" content="assets/cover-preview.jpg" />
+  <meta name="theme-color" content="#111417" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-bar">
+    <a class="site-brand" href="#p=01">
+      <strong>CRAMD &amp; CONE</strong>
+      <span>NO. 042 // SEAN MARTENS</span>
+    </a>
+    <nav class="site-controls" aria-label="Issue controls">
+      <div class="segmented" role="group" aria-label="Reading mode">
+        <button type="button" id="btnModeMag" class="btn is-active">Magazine</button>
+        <button type="button" id="btnModeArt" class="btn">Read View</button>
+      </div>
+      <button type="button" id="btnLayoutToggle" class="btn">1-Page Flip</button>
+      <button type="button" id="btnContents" class="btn">Contents</button>
+      <a class="btn btn-download" href="downloads/Cramd-and-Cone-Issue-042.pdf" download="Cramd-and-Cone-Issue-042.pdf">PDF</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- MODE 1: AUTHENTIC MAGAZINE FLIPBOOK -->
+    <section id="magazineView" class="mag-shell" aria-label="Magazine flipbook view">
+      <div id="stageWrap" class="mag-stage-wrap">
+        <button type="button" id="btnPrev" class="mag-nav-btn mag-nav-prev" aria-label="Previous spread">&lsaquo;</button>
+        <div class="mag-stage">
+          <img id="stageImg" alt="Cramd &amp; Cone magazine page" fetchpriority="high" />
+        </div>
+        <button type="button" id="btnNext" class="mag-nav-btn mag-nav-next" aria-label="Next spread">&rsaquo;</button>
+      </div>
+      <div class="mag-meta">
+        <span class="pill-page"><span id="pageBadge">P. 01</span></span>
+        <span id="pageTitle">Front Cover — He Always Shows Up</span>
+        <span class="mag-hint">Click page to zoom &bull; Arrows or swipe to turn &bull; C for Contents</span>
+      </div>
+      <div id="filmstrip" class="mag-filmstrip" aria-label="Page thumbnails"></div>
+    </section>
+
+    <!-- MODE 2: RESPONSIVE EDITORIAL SCROLL READER -->
+    <section id="articleView" class="ed-shell" aria-label="Editorial reader view" hidden>
+      
+            <article class="ed-section ed-cover" id="article-p01">
+              <div class="ed-cover-top">
+                <span>SPECIAL ISSUE  //  NO. 042</span>
+                <span>THE SEAN MARTENS ISSUE</span>
+              </div>
+              <div class="ed-cover-mast">
+                <h1 class="ed-masthead">CRAMD &amp; CONE</h1>
+                <p class="ed-mast-sub">DIRT  •  STREET  •  FERRIES  •  ICE CREAM</p>
+              </div>
+              <div class="ed-cover-photo">
+                <img src="assets/photos/2017-07-01-garage.webp" alt="Sean Martens with his Honda CBR1000RR outside the old garage" width="1400" height="1050" fetchpriority="high" />
+                <div class="ed-snipe">
+                  <span class="ed-snipe-kicker">EXCLUSIVE</span>
+                  <strong>SPECIAL DELIVERY</strong>
+                  <span>HOW TO FIT A DIRT BIKE IN A SEDAN // P.02</span>
+                </div>
+              </div>
+              <div class="ed-cover-deck">
+                <h2 class="ed-cover-hero">HE ALWAYS SHOWS UP.</h2>
+                <div class="ed-cover-shootout">
+                  <span class="ed-badge-red">SHOOTOUT</span>
+                  <span>1994 CR250 vs. 2027 EC300  //  NEVER BET AGAINST CONE</span>
+                </div>
+                <ul class="ed-cover-bullets"><li>CANYON LOOP ICE CREAM</li><li>ROADSIDE CAMPING</li><li>THE RICHMOND SECRET TRACK</li></ul>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-dark" id="article-p02">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">FROM THE EDITOR</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">MARC SHERWOOD</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 02</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/49.webp" alt="Sean giving a thumbs-up next to a dirt bike packed in a sedan trunk" width="1400" height="1050" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-yellow">NO TRUCK? NO TRAILER? NO PROBLEM.</figcaption>
+                </figure>
+                <div class="ed-grid-2">
+                  <div>
+                    <h2 class="ed-title">SPECIAL DELIVERY</h2>
+                    <div class="ed-accent-bar"></div>
+                    <p class="ed-body">You never know how Sean will show up with a bike. But he will ALWAYS show up.</p>
+                    <p class="ed-byline">— MARC SHERWOOD, EDITOR-IN-CHIEF</p>
+                  </div>
+                  <aside class="ed-card ed-toc-card">
+                    <div class="ed-card-head head-red">INSIDE ISSUE 042</div>
+                    <ol class="ed-toc-list"><li><a href="#article-p03"><span class="toc-num">03</span><span class="toc-dept">ROAD TEST</span><span class="toc-title">The First Loop</span></a></li><li><a href="#article-p04"><span class="toc-num">04</span><span class="toc-dept">DIRT</span><span class="toc-title">There It Is Again</span></a></li><li><a href="#article-p05"><span class="toc-num">05</span><span class="toc-dept">CRASH REPORT</span><span class="toc-title">Oh, That’s Rib Day.</span></a></li><li><a href="#article-p06"><span class="toc-num">06</span><span class="toc-dept">TOURING</span><span class="toc-title">The Crossing &amp; Bear Insurance</span></a></li><li><a href="#article-p08"><span class="toc-num">08</span><span class="toc-dept">FUEL STOP</span><span class="toc-title">Cones with Cone</span></a></li><li><a href="#article-p09"><span class="toc-num">09</span><span class="toc-dept">LOCAL RIDES</span><span class="toc-title">Out for a Rip</span></a></li><li><a href="#article-p10"><span class="toc-num">10</span><span class="toc-dept">WINTER / SHOP</span><span class="toc-title">Tylor &amp; The Cyborg • Precision Cuts</span></a></li><li><a href="#article-p12"><span class="toc-num">12</span><span class="toc-dept">ENDURO</span><span class="toc-title">Getting Stung &amp; Coming Back</span></a></li><li><a href="#article-p14"><span class="toc-num">14</span><span class="toc-dept">SHOOTOUT</span><span class="toc-title">1994 CR250 vs. 2027 EC300</span></a></li><li><a href="#article-p15"><span class="toc-num">15</span><span class="toc-dept">FROM MARC</span><span class="toc-title">For Sean</span></a></li></ol>
+                  </aside>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-light" id="article-p03">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">ROAD TEST</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">1 JULY 2017</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 03</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/2017-07-01-garage.webp" alt="THE FIRST LOOP" width="1400" height="1050" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-red">TEST FILE  //  JULY 2017</figcaption>
+                </figure>
+                <div class="ed-grid-2">
+                  <div>
+                    <h2 class="ed-title">THE FIRST LOOP</h2>
+                    <p class="ed-body">Vancouver to Osoyoos and back. Out through the States, home through Canada. That’s Sean with his CBR1000RR. Such a fun ride.</p>
+                  </div>
+                  <aside class="ed-card">
+                    <div class="ed-card-head head-ink">LOOP LOG</div>
+                    <dl class="ed-spec-list"><div class="ed-spec-row"><dt>ROUTE</dt><dd>Vancouver to Osoyoos</dd></div><div class="ed-spec-row"><dt>OUTBOUND</dt><dd>Through the States</dd></div><div class="ed-spec-row"><dt>RETURN</dt><dd>Through Canada</dd></div><div class="ed-spec-row"><dt>BIKE</dt><dd>Honda CBR1000RR</dd></div><div class="ed-spec-row"><dt>RIDER</dt><dd>Sean Martens</dd></div></dl>
+                  </aside>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-light" id="article-p04">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">DIRT</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">JUNE 2016</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 04</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/24.webp" alt="THERE IT IS AGAIN" width="1400" height="1050" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-red">FIELD TEST  //  JUNE 2016</figcaption>
+                </figure>
+                <div class="ed-grid-2">
+                  <div>
+                    <h2 class="ed-title">THERE IT IS AGAIN</h2>
+                    <p class="ed-body">I think this is when the dirt bike bug got me again. I was out on the TE450 with Sean and PJ. I can tell you what I was riding. PJ was on … some bike.</p>
+                  </div>
+                  <aside class="ed-card">
+                    <div class="ed-card-head head-red">THE LINEUP</div>
+                    <dl class="ed-spec-list"><div class="ed-spec-row"><dt>MARC</dt><dd>TE450</dd></div><div class="ed-spec-row"><dt>SEAN</dt><dd>On site</dd></div><div class="ed-spec-row"><dt>PJ</dt><dd>“… some bike.”</dd></div></dl>
+                  </aside>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-dark" id="article-p05">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">CRASH REPORT</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">RICHMOND’S “SECRET TRACK”</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 05</span>
+        </header>
+        
+                <div class="ed-hazard" aria-hidden="true"></div>
+                <div class="ed-seq-grid">
+                  <figure class="ed-seq-card">
+                    <img src="assets/photos/28.webp" alt="14 AUG 2016  //  2:01:47 PM" width="1400" height="1872" loading="lazy" decoding="async" />
+                    <span class="ed-seq-badge">FRAME 01</span>
+                    <figcaption>14 AUG 2016  //  2:01:47 PM</figcaption>
+                  </figure>
+                  <div class="ed-seq-delta">+4 SEC</div>
+                  <figure class="ed-seq-card is-highlight">
+                    <img src="assets/photos/29.webp" alt="FOUR SECONDS LATER" width="1400" height="1867" loading="lazy" decoding="async" />
+                    <span class="ed-seq-badge is-yellow">FRAME 02</span>
+                    <figcaption>FOUR SECONDS LATER</figcaption>
+                  </figure>
+                </div>
+                <div class="ed-grid-2">
+                  <div>
+                    <h2 class="ed-title">OH, THAT’S RIB DAY.</h2>
+                    <p class="ed-body">I can feel it just looking at this. Crashed at the secret track and cracked a few ribs. Still a fun day with my buddy.</p>
+                  </div>
+                  <aside class="ed-card ed-card-dark">
+                    <div class="ed-card-head head-yellow">POST-CRASH VERDICT</div>
+                    <dl class="ed-spec-list"><div class="ed-spec-row"><dt>DAMAGE</dt><dd>A few cracked ribs</dd></div><div class="ed-spec-row"><dt>MOOD</dt><dd>Still a fun day</dd></div></dl>
+                  </aside>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-light" id="article-p06">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">TOURING</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">5 AUGUST 2017  •  10:58 AM</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 06</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/58.webp" alt="THE CROSSING" width="1400" height="1050" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-red ed-tag-right">10:58 AM</figcaption>
+                </figure>
+                <h2 class="ed-title">THE CROSSING</h2>
+                <p class="ed-body ed-body-wide">Sean and I have been on a lot of ferries together. Some of you will find a joke in that.</p>
+                <div class="ed-next-pill"><a href="#article-p07">SAME DAY, 10 HOURS LATER &raquo; P.07</a></div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-dark" id="article-p07">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">CAMPING GEAR</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">5 AUGUST 2017  •  9:14 PM</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 07</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/60.webp" alt="BEAR INSURANCE" width="1400" height="1050" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-yellow">9:14 PM</figcaption>
+                </figure>
+                <div class="ed-grid-2">
+                  <div>
+                    <h2 class="ed-title">BEAR INSURANCE</h2>
+                    <p class="ed-body">We figured either the serial killer in the van was going to abduct us or a bear was going to eat us. We both slept with sticks and helmets. I did think about putting the beef jerky under Sean’s tent. Just to be safe.</p>
+                  </div>
+                  <aside class="ed-card ed-card-dark">
+                    <div class="ed-card-head head-yellow">OVERNIGHT KIT</div>
+                    <dl class="ed-spec-list"><div class="ed-spec-row"><dt>DEFENSE</dt><dd>Sticks &amp; helmets</dd></div><div class="ed-spec-row"><dt>THREAT</dt><dd>Bear or van</dd></div><div class="ed-spec-row"><dt>PLAN B</dt><dd>Beef jerky (considered)</dd></div></dl>
+                  </aside>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-light" id="article-p08">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">FUEL STOP</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">THE CANYON LOOP</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 08</span>
+        </header>
+        
+                <div class="ed-portrait-grid">
+                  <figure class="ed-portrait-photo">
+                    <img src="assets/photos/83.webp" alt="CONES WITH CONE" width="1400" height="1867" loading="lazy" decoding="async" />
+                  </figure>
+                  <div class="ed-portrait-side">
+                    <h2 class="ed-title ed-title-stacked">CONES<br>WITH<br>CONE</h2>
+                    <blockquote class="ed-pullquote">“THEN IT’S A RACE AGAINST THE CLOCK.”</blockquote>
+                    <p class="ed-body">Doesn’t get much better. We can stop at the farm for ice cream on the canyon loop. I’m a lactose rejector. Some rides I can’t say no. Then it’s a race against the clock. God help me if there’s traffic.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-dark" id="article-p09">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">LOCAL RIDES</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">MAY 2017</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 09</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/51.webp" alt="OUT FOR A RIP" width="1400" height="1050" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-yellow">CAUGHT IN THE ACT  //  MAY 2017</figcaption>
+                </figure>
+                <h2 class="ed-title ed-title-xl">OUT FOR A RIP</h2>
+                <div class="ed-accent-bar"></div>
+                <p class="ed-body">Around town, by the looks of it.</p>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-light" id="article-p10">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">WINTER TESTING</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">OFF THE BIKES</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 10</span>
+        </header>
+        
+                <div class="ed-diptych-grid">
+                  <figure class="ed-diptych-card">
+                    <img src="assets/photos/10.webp" alt="MARCH 2014" width="960" height="1280" loading="lazy" decoding="async" />
+                    <figcaption class="ed-cap-dark">MARCH 2014</figcaption>
+                  </figure>
+                  <figure class="ed-diptych-card">
+                    <img src="assets/photos/39.webp" alt="JANUARY 2017" width="1400" height="1867" loading="lazy" decoding="async" />
+                    <figcaption class="ed-cap-red">JANUARY 2017</figcaption>
+                  </figure>
+                </div>
+                <h2 class="ed-title ed-title-xl">TYLOR AND THE CYBORG</h2>
+                <p class="ed-kicker-muted">WINTER TESTING // MARCH 2014 &amp; JANUARY 2017</p>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-dark" id="article-p11">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">SHOP TALK</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">CHRISTMAS EVE 2026</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 11</span>
+        </header>
+        
+                <div class="ed-portrait-grid is-reversed">
+                  <div class="ed-portrait-side">
+                    <h2 class="ed-title ed-title-stacked">PRECISION<br>CUTS</h2>
+                    <div class="ed-accent-bar"></div>
+                    <p class="ed-body">You think his magic is limited to a machine shop or a motorcycle? Nope. He carved up this ham like it was his job.</p>
+                    <aside class="ed-card ed-card-dark">
+                      <div class="ed-card-head head-yellow">SHOP NOTES</div>
+                      <ul class="ed-check-list"><li>MACHINE SHOP // YES</li><li>MOTORCYCLES // YES</li><li>CHRISTMAS HAM // YES</li></ul>
+                    </aside>
+                  </div>
+                  <figure class="ed-portrait-photo">
+                    <img src="assets/photos/121.webp" alt="PRECISION CUTS" width="1400" height="1859" loading="lazy" decoding="async" />
+                  </figure>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-light" id="article-p12">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">ENDURO</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">SEPTEMBER 2026</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 12</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/117.webp" alt="I GOT THE BUG BY GETTING STUNG" width="1400" height="1054" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-red">STOP 01  //  THE CABIN</figcaption>
+                </figure>
+                <h2 class="ed-title">I GOT THE BUG BY GETTING STUNG</h2>
+                <div class="ed-grid-2">
+                  <p class="ed-body">I was riding the RM250. It hurt. I felt like a baby. I figured I was holding everybody up. I was the one who felt that way. They didn’t.</p>
+                  <blockquote class="ed-pullquote">“I WAS THE ONE WHO FELT THAT WAY. THEY DIDN’T.”</blockquote>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-dark" id="article-p13">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">ENDURO</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">SAME STOP, TEN SECONDS LATER</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 13</span>
+        </header>
+        
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/118.webp" alt="I WANTED TO COME BACK" width="1400" height="1054" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-yellow">+10 SECONDS  //  PANNING RIGHT</figcaption>
+                </figure>
+                <h2 class="ed-title">I WANTED TO COME BACK</h2>
+                <p class="ed-body ed-body-wide">That’s what I remember about that day. I was in pain and these guys had me wanting to come back and do it again. Now I was on a mission to get a proper enduro bike.</p>
+                <div class="ed-mission-stamp">MISSION: PROPER ENDURO BIKE</div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-light" id="article-p14">
+              <div class="ed-wrap">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">SHOOTOUT</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">DECEMBER 2026</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 14</span>
+        </header>
+        
+                <div class="ed-hazard is-red" aria-hidden="true"></div>
+                <figure class="ed-hero-figure">
+                  <img src="assets/photos/120.webp" alt="1994 CR250 vs. 2027 EC300" width="1400" height="1054" loading="lazy" decoding="async" />
+                  <figcaption class="ed-tag-red">HEAD-TO-HEAD SHOOTOUT</figcaption>
+                </figure>
+                <h2 class="ed-shootout-title">
+                  <span class="sh-red">1994 CR250</span>
+                  <span class="sh-vs">VS.</span>
+                  <span class="sh-ink">2027 EC300</span>
+                </h2>
+                <div class="ed-grid-2">
+                  <p class="ed-body">Sean’s on his ’94 Honda CR250. Jay’s on his 2027 EC300. Sean outrides us like he’s on the perfect machine and we’re on pit bikes. Which is pretty much the opposite of what’s going on here.</p>
+                  <aside class="ed-card">
+                    <div class="ed-card-head head-ink">TALE OF THE TAPE</div>
+                    <dl class="ed-spec-list"><div class="ed-spec-row"><dt>SEAN</dt><dd>’94 Honda CR250</dd></div><div class="ed-spec-row"><dt>JAY</dt><dd>2027 EC300</dd></div><div class="ed-spec-row is-verdict"><dt>THE VERDICT</dt><dd>Never bet against Cone</dd></div></dl>
+                  </aside>
+                </div>
+              </div>
+            </article>
+            
+
+            <article class="ed-section theme-dark ed-letter" id="article-p15">
+              <div class="ed-wrap ed-wrap-narrow">
+                
+        <header class="ed-head">
+          <div class="ed-dept">
+            <span class="ed-slash" aria-hidden="true"></span>
+            <span class="ed-dept-name">FROM MARC</span>
+            <span class="ed-sep">//</span>
+            <span class="ed-subdept">FOR SEAN</span>
+          </div>
+          <span class="ed-folio">CRAMD &amp; CONE // 15</span>
+        </header>
+        
+                <figure class="ed-letter-photo">
+                  <img src="assets/photos/48.webp" alt="Marc and Sean together in riding gear" width="1400" height="1050" loading="lazy" decoding="async" />
+                </figure>
+                <div class="ed-letter-rule"></div>
+                <h2 class="ed-letter-salutation">SEAN,</h2>
+                <div class="ed-letter-body">
+                  <p>I went looking for pictures of us riding.<br>I kept picking the ones where we’d stopped.</p><p>You’ve always been there for me, even when I wasn’t looking around for you.<br>The best me is when you’re around.<br>And I think you do that for everybody.</p>
+                </div>
+                <p class="ed-letter-signoff">
+                  <span>Thanks, buddy.</span>
+                  <strong>— Marc</strong>
+                </p>
+              </div>
+            </article>
+            
+
+            <article class="ed-section ed-backcover" id="article-p16">
+              <div class="ed-back-inner">
+                <figure class="ed-back-frame">
+                  <img src="assets/photos/36.webp" alt="Sean and Marc on the trail" width="1400" height="1872" loading="lazy" decoding="async" />
+                </figure>
+                <h2 class="ed-back-headline">WHERE ARE WE RIDING NEXT?</h2>
+                <div class="ed-back-foot">
+                  <span>CRAMD &amp; CONE  //  NO. 042</span>
+                  <span>THE SEAN MARTENS ISSUE</span>
+                </div>
+              </div>
+            </article>
+            
+    </section>
+  </main>
+
+  <!-- Native <dialog>: Issue Contents -->
+  <dialog id="tocDialog" aria-label="Issue Contents">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <h2>INSIDE ISSUE 042</h2>
+        <button type="button" class="btn" onclick="this.closest('dialog').close()">Close</button>
+      </div>
+      <ul id="tocList" class="toc-dialog-list"></ul>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog>: Full-resolution Page Zoom -->
+  <dialog id="zoomDialog" aria-label="Zoomed page view">
+    <div class="zoom-wrap">
+      <img id="zoomImg" alt="Zoomed magazine page" />
+      <button type="button" class="btn" onclick="this.closest('dialog').close()">Close Zoom (Esc)</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
